@@ -51,6 +51,7 @@ HOST,www.lsky.pro,custom-proxy-rules-qx
 HOST,pixhost.to,custom-proxy-rules-qx
 HOST,knjc.cfd,custom-proxy-rules-qx
 HOST,img.netok.xyz,custom-proxy-rules-qx
+HOST-SUFFIX,sfw.vc,custom-proxy-rules-qx
 
 # 订阅
 HOST-SUFFIX,170203.xyz,custom-proxy-rules-qx

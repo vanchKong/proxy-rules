@@ -52,6 +52,10 @@ payload:
   - DOMAIN-SUFFIX,szhdy.com
   - IP-CIDR,94.16.116.201/22 # vvpro
   - DOMAIN-SUFFIX,alibabacloud.com
+  - DOMAIN,www.batchatim.com
+  - DOMAIN,shared.youdao.com
+
+
 
   # PT 网站
   - DOMAIN-SUFFIX,m-team.cc

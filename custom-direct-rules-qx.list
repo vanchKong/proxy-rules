@@ -45,7 +45,10 @@ HOST,aeventlog.beacon.qq.com,custom-direct-rules-qx
 HOST-SUFFIX,mmstat.com,custom-direct-rules-qx
 HOST-SUFFIX,szhdy.com,custom-direct-rules-qx
 IP-CIDR,94.16.116.201/22,custom-direct-rules-qx # vvpro
-HOST-SUFFIX,alibabacloud.com
+HOST-SUFFIX,alibabacloud.com,custom-direct-rules-qx
+HOST,www.batchatim.com,custom-direct-rules-qx
+HOST,shared.youdao.com,custom-direct-rules-qx
+
 
 
 # PT 网站

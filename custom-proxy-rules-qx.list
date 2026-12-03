@@ -52,6 +52,11 @@ HOST,pixhost.to,custom-proxy-rules-qx
 HOST,knjc.cfd,custom-proxy-rules-qx
 HOST,img.netok.xyz,custom-proxy-rules-qx
 HOST-SUFFIX,sfw.vc,custom-proxy-rules-qx
+HOST-SUFFIX,huangguoai.com,custom-proxy-rules-qx
+HOST,checkout.dodopayments.com,custom-proxy-rules-qx
+HOST-SUFFIX,okx.com,custom-proxy-rules-qx
+HOST,feelmtech.com,custom-proxy-rules-qx
+
 
 # 订阅
 HOST-SUFFIX,170203.xyz,custom-proxy-rules-qx
@@ -75,6 +80,7 @@ HOST,djjc.cfd,custom-proxy-rules-qx
 HOST-SUFFIX,52pokemon.cc,custom-proxy-rules-qx
 HOST-SUFFIX,love.52pokemon.cc,custom-proxy-rules-qx
 HOST-SUFFIX,love.521pokemon.com,custom-proxy-rules-qx
+HOST-SUFFIX,pqjc.site,custom-proxy-rules-qx
 
 
   # PT 网站

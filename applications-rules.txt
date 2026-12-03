@@ -87,3 +87,4 @@ payload:
   - PROCESS-NAME,OverwolfBrowser.exe
   - PROCESS-NAME,OverwolfUpdater.exe
   - PROCESS-NAME,Notion Helper
+  - PROCESS-NAME,Trae CN Helper

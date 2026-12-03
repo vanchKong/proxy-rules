@@ -53,6 +53,10 @@ payload:
   - DOMAIN,knjc.cfd
   - DOMAIN,img.netok.xyz
   - DOMAIN-SUFFIX,sfw.vc
+  - DOMAIN-SUFFIX,huangguoai.com
+  - DOMAIN,checkout.dodopayments.com
+  - DOMAIN-SUFFIX,okx.com
+  - DOMAIN,feelmtech.com
 
   # 订阅
   - DOMAIN-SUFFIX,170203.xyz

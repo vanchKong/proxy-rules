@@ -48,6 +48,10 @@ IP-CIDR,94.16.116.201/22,custom-direct-rules-qx # vvpro
 HOST-SUFFIX,alibabacloud.com,custom-direct-rules-qx
 HOST,www.batchatim.com,custom-direct-rules-qx
 HOST,shared.youdao.com,custom-direct-rules-qx
+HOST,api.spiderai.fun,custom-direct-rules-qx
+HOST,api.gogoapi.dev,custom-direct-rules-qx
+HOST,fun123.ai,custom-direct-rules-qx
+HOST,cheapai.info,custom-direct-rules-qx
 
 
 

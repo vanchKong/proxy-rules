@@ -53,6 +53,10 @@ IP-CIDR,94.16.116.201/22 # vvpro
 DOMAIN-SUFFIX,alibabacloud.com
 DOMAIN,www.batchatim.com
 DOMAIN,shared.youdao.com
+DOMAIN,api.spiderai.fun
+DOMAIN,api.gogoapi.dev
+DOMAIN,fun123.ai
+DOMAIN,cheapai.info
 
 # PT 网站
 DOMAIN-SUFFIX,m-team.cc

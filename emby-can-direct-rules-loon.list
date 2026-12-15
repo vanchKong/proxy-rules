@@ -92,5 +92,8 @@ DOMAIN,emby.rochub.xyz
 DOMAIN,emby.cf.rochub.xyz:
 # 周三晚
 DOMAIN,zhousanwan.xyz
-飞喵
+# 飞喵
 DOMAIN,gy.meowfly.de
+# olivoo
+DOMAIN-SUFFIX,olivoo.org
+DOMAIN-SUFFIX,xoxofast.cn

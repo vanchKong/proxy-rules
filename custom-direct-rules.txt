@@ -54,6 +54,10 @@ payload:
   - DOMAIN-SUFFIX,alibabacloud.com
   - DOMAIN,www.batchatim.com
   - DOMAIN,shared.youdao.com
+  - DOMAIN,api.spiderai.fun
+  - DOMAIN,api.gogoapi.dev
+  - DOMAIN,fun123.ai
+  - DOMAIN,cheapai.info
 
 
 

@@ -52,6 +52,16 @@ HOST,api.spiderai.fun,custom-direct-rules-qx
 HOST,api.gogoapi.dev,custom-direct-rules-qx
 HOST,fun123.ai,custom-direct-rules-qx
 HOST,cheapai.info,custom-direct-rules-qx
+HOST,developer.amd.com.cn,custom-direct-rules-qx
+HOST,tokenhub.tencentmaas.com,custom-direct-rules-qx
+HOST,us-api.tokenhub.com,custom-direct-rules-qx
+HOST,chongcheapi.com,custom-direct-rules-qx
+HOST,kylin.icu,custom-direct-rules-qx
+HOST,zhishu.dev,custom-direct-rules-qx
+HOST,api.shenwenai.com,custom-direct-rules-qx
+HOST,api.matrix-ai.cc,custom-direct-rules-qx
+HOST,api.keyvia.cc,custom-direct-rules-qx
+HOST,api.buysr.cn,custom-direct-rules-qx
 
 
 

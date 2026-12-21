@@ -57,6 +57,16 @@ DOMAIN,api.spiderai.fun
 DOMAIN,api.gogoapi.dev
 DOMAIN,fun123.ai
 DOMAIN,cheapai.info
+DOMAIN,developer.amd.com.cn
+DOMAIN,tokenhub.tencentmaas.com
+DOMAIN,us-api.tokenhub.com
+DOMAIN,chongcheapi.com
+DOMAIN,kylin.icu
+DOMAIN,zhishu.dev
+DOMAIN,api.shenwenai.com
+DOMAIN,api.matrix-ai.cc
+DOMAIN,api.keyvia.cc
+DOMAIN,api.buysr.cn
 
 # PT 网站
 DOMAIN-SUFFIX,m-team.cc
